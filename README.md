@@ -10,14 +10,6 @@ docker run --rm -p 8080:80 openvillage
 # http://localhost:8080
 ```
 
-## Dokploy
-
-1. New Application → Docker
-2. Source: загрузить эту папку (или подключить git-репозиторий)
-3. Build Type: Dockerfile (он в корне)
-4. Port: 80
-5. Health-check path: `/healthz`
-
 ## Структура
 
 - `index.html` — главная страница
