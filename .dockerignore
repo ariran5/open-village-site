@@ -1,0 +1,7 @@
+.git
+.gitignore
+.DS_Store
+_sources/
+*.md
+node_modules
+.playwright-mcp
